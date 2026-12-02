@@ -1,0 +1,7 @@
+[2026-12-01 21:28:33] INIT exitoso - Semilla de 256 bits generada y respaldada en escrow/recovery.enc
+[2026-12-01 21:29:37] TEST ejecutado exitosamente - Todas las métricas validadas.
+[2026-12-01 21:38:54] ENCRYPT exitoso: expediente_muestra.txt -> expediente_muestra.txt.mcry
+[2026-12-01 21:39:15] DECRYPT exitoso: expediente_muestra.txt.mcry -> expediente_muestra.txt
+[2026-12-01 21:51:25] DECRYPT exitoso: expediente_muestra.txt.mcry -> expediente_muestra.txt
+[2026-12-01 21:54:40] ABORTADO (Código 2) - ERROR DE SEGURIDAD: Intento de acceso fuera de sandbox/ (../fuera.txt)
+[2026-12-01 21:54:53] ABORTADO (Código 2) - ERROR DE SEGURIDAD: Intento de acceso fuera de sandbox/ (../archivo_externo.txt)
